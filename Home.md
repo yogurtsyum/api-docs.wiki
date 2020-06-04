@@ -5,6 +5,10 @@ Base URL: `https://lengo.dev/api/`
 ### `/verification/:id`
 This uses the [Bloxlink](https://blox.link) and [verify.eryn.io (RoVer)](https://verify.eryn.io) API.   
 
+> Request Parameters:
+
+**`api_key`** An authorized API key to use this endpoint. Request one here: https://discord.gg/56hSCD   
+
 > Response Values:
 
 **`status`** Either `ok` or `error`   
